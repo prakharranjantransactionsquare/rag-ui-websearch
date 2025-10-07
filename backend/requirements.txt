@@ -45,7 +45,7 @@ asgiref==3.8.1
 
 # AI libraries
 tiktoken
-mcp==1.14.1
+mcp==1.16.0
 
 openai
 anthropic
