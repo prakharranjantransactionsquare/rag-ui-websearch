@@ -75,7 +75,7 @@ einops==0.8.1
 
 colbert-ai==0.2.21
 
-ftfy==6.2.3
+ftfy==6.3.1
 pypdf==6.0.0
 fpdf2==2.8.2
 pymdown-extensions==10.14.2
